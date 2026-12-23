@@ -20,9 +20,10 @@ namespace project
         ProcessStartInfo startInfo = new ProcessStartInfo("C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe");
         private void naBtn_Click(object sender, EventArgs e)
         {
-            startInfo.Arguments = "https://www.youtube.com/watch?v=izunRLYzHU0";
-            Process.Start(startInfo);
-
+            //startInfo.Arguments = "https://www.youtube.com/watch?v=izunRLYzHU0";
+            //Process.Start(startInfo);
+            na na1 = new na();
+            na1.ShowDialog();
         }
 
         private void button1_Click(object sender, EventArgs e)

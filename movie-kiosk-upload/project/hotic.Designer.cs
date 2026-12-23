@@ -44,7 +44,7 @@
             // comboBox1
             // 
             comboBox1.FormattingEnabled = true;
-            comboBox1.Items.AddRange(new object[] { "08/01", "08/02", "08/03", "08/04", "08/05" });
+            comboBox1.Items.AddRange(new object[] { "08/10", "08/11", "08/12", "08/13", "08/15" });
             comboBox1.Location = new Point(220, 81);
             comboBox1.Name = "comboBox1";
             comboBox1.Size = new Size(121, 23);
@@ -147,6 +147,7 @@
             Controls.Add(comboBox1);
             Name = "hotic";
             Text = "hotic";
+            Load += hotic_Load;
             ((System.ComponentModel.ISupportInitialize)pictureBox6).EndInit();
             ResumeLayout(false);
             PerformLayout();

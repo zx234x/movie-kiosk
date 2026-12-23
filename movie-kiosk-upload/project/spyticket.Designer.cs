@@ -123,8 +123,8 @@
             // comboBox1
             // 
             comboBox1.FormattingEnabled = true;
-            comboBox1.Items.AddRange(new object[] { "08/01", "08/02", "08/03", "08/04", "08/05" });
-            comboBox1.Location = new Point(137, 118);
+            comboBox1.Items.AddRange(new object[] { "08/10", "08/11", "08/12", "08/13", "08/14" });
+            comboBox1.Location = new Point(160, 117);
             comboBox1.Name = "comboBox1";
             comboBox1.Size = new Size(121, 23);
             comboBox1.TabIndex = 9;
@@ -146,7 +146,6 @@
             Controls.Add(label2);
             Name = "spyticket";
             Text = "spyticket";
-            
             ((System.ComponentModel.ISupportInitialize)pictureBox5).EndInit();
             ResumeLayout(false);
             PerformLayout();

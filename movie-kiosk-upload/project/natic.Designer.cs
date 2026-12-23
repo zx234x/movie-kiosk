@@ -144,6 +144,7 @@
             Controls.Add(label4);
             Name = "natic";
             Text = "natic";
+            Load += natic_Load;
             ((System.ComponentModel.ISupportInitialize)pictureBox7).EndInit();
             ResumeLayout(false);
             PerformLayout();

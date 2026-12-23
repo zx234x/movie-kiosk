@@ -21,8 +21,10 @@ namespace project
         ProcessStartInfo startInfo = new ProcessStartInfo("C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe");
         private void hopeBtn_Click(object sender, EventArgs e)
         {
-            startInfo.Arguments = "https://www.youtube.com/watch?v=DrNM5QhAr_M";
-            Process.Start(startInfo);
+            //startInfo.Arguments = "https://www.youtube.com/watch?v=DrNM5QhAr_M";
+            //Process.Start(startInfo);
+            hope1 ho1 = new hope1();
+            ho1.ShowDialog();
 
         }
         // 호프 예매

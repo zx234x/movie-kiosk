@@ -25,8 +25,11 @@ namespace project
 
         private void spyBtn_Click(object sender, EventArgs e)
         {
-            startInfo.Arguments = "https://www.youtube.com/watch?v=KRarob7gwC4";
-            Process.Start(startInfo);
+            // startInfo.Arguments = "https://www.youtube.com/watch?v=KRarob7gwC4";
+
+            //Process.Start(startInfo);
+            Form3 form3 = new Form3();
+            form3.ShowDialog();
         }
         // 스파이더맨 예매
         private void button1_Click(object sender, EventArgs e)

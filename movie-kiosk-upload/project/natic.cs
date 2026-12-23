@@ -121,6 +121,21 @@ namespace project
                 hosi.ShowDialog();
             }
         }
+
+        private void natic_Load(object sender, EventArgs e)
+        {
+
+            comboBox1.Items.Clear();
+            DateTime today = DateTime.Today;
+
+            for (int i = 1; i <= 5; i++)
+            {
+                DateTime targetDate = today.AddDays(i);
+                string dateString = targetDate.ToString("M\\/dd");
+                comboBox1.Items.Add(dateString);
+            }
+        }
+        
     }
 }
 
