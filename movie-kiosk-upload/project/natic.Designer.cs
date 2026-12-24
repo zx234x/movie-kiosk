@@ -98,7 +98,7 @@
             button3.TabIndex = 9;
             button3.Text = "19:20";
             button3.UseVisualStyleBackColor = true;
-            button3.Click += button3_Click_1;
+            button3.Click += button3_Click;
             // 
             // button4
             // 
@@ -108,6 +108,7 @@
             button4.TabIndex = 9;
             button4.Text = "22:40";
             button4.UseVisualStyleBackColor = true;
+            button4.Click += button4_Click;
             // 
             // button5
             // 
@@ -117,6 +118,7 @@
             button5.TabIndex = 9;
             button5.Text = "21:30";
             button5.UseVisualStyleBackColor = true;
+            button5.Click += button5_Click;
             // 
             // button6
             // 
@@ -126,6 +128,7 @@
             button6.TabIndex = 9;
             button6.Text = "20:40";
             button6.UseVisualStyleBackColor = true;
+            button6.Click += button6_Click;
             // 
             // natic
             // 

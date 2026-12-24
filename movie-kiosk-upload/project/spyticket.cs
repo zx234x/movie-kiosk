@@ -48,7 +48,7 @@ namespace project
             else
             {
                 string date = comboBox1.SelectedItem.ToString();
-                string time = "16:30";
+                string time = "18:00";
                 spysit spsit = new spysit(date, time);
                 spsit.ShowDialog();
             }
@@ -63,7 +63,7 @@ namespace project
             else
             {
                 string date = comboBox1.SelectedItem.ToString();
-                string time = "16:30";
+                string time = "19:30";
                 spysit spsit = new spysit(date, time);
                 spsit.ShowDialog();
             }
@@ -78,7 +78,7 @@ namespace project
             else
             {
                 string date = comboBox1.SelectedItem.ToString();
-                string time = "16:30";
+                string time = "21:30";
                 spysit spsit = new spysit(date, time);
                 spsit.ShowDialog();
             }
@@ -93,7 +93,7 @@ namespace project
             else
             {
                 string date = comboBox1.SelectedItem.ToString();
-                string time = "16:30";
+                string time = "22:30";
                 spysit spsit = new spysit(date, time);
                 spsit.ShowDialog();
             }
@@ -108,7 +108,7 @@ namespace project
             else
             {
                 string date = comboBox1.SelectedItem.ToString();
-                string time = "16:30";
+                string time = "23:00";
                 spysit spsit = new spysit(date, time);
                 spsit.ShowDialog();
             }

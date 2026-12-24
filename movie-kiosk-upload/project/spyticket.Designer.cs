@@ -78,7 +78,7 @@
             button2.TabIndex = 8;
             button2.Text = "18:00";
             button2.UseVisualStyleBackColor = true;
-            button2.Click += button1_Click;
+            button2.Click += button2_Click;
             // 
             // button3
             // 
@@ -88,7 +88,7 @@
             button3.TabIndex = 8;
             button3.Text = "19:30";
             button3.UseVisualStyleBackColor = true;
-            button3.Click += button1_Click;
+            button3.Click += button3_Click;
             // 
             // button6
             // 
@@ -98,7 +98,7 @@
             button6.TabIndex = 8;
             button6.Text = "23:00";
             button6.UseVisualStyleBackColor = true;
-            button6.Click += button1_Click;
+            button6.Click += button6_Click;
             // 
             // button7
             // 
@@ -108,7 +108,7 @@
             button7.TabIndex = 8;
             button7.Text = "22:30";
             button7.UseVisualStyleBackColor = true;
-            button7.Click += button1_Click;
+            button7.Click += button7_Click;
             // 
             // button8
             // 
@@ -118,7 +118,7 @@
             button8.TabIndex = 8;
             button8.Text = "21:30";
             button8.UseVisualStyleBackColor = true;
-            button8.Click += button1_Click;
+            button8.Click += button8_Click;
             // 
             // comboBox1
             // 
