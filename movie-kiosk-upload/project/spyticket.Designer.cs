@@ -146,6 +146,7 @@
             Controls.Add(label2);
             Name = "spyticket";
             Text = "spyticket";
+            Load += spyticket_Load;
             ((System.ComponentModel.ISupportInitialize)pictureBox5).EndInit();
             ResumeLayout(false);
             PerformLayout();
